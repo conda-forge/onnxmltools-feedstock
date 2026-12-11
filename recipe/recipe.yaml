@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: onnxmltools
-  version: "1.16.0"
+  version: "1.17.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/onnxmltools-${{ version }}.tar.gz
-    sha256: cd76e0a7ba6a3c4ca4acf3b4c7973cda6a70f2edc146ab11d4efc3dfbee6805a
+    sha256: a227fed9254347268feb3be70e81e97991c8b306f67897ae4040fefeacaaad8f
   - url: https://raw.githubusercontent.com/onnx/onnxmltools/${{ version }}/requirements.txt
     sha256: f92d283a3e3737a71589af98ef83d528fd8d6f104b11fde77da04c3a8c38d897
     file_name: requirements.txt
