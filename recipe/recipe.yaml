@@ -28,14 +28,18 @@ requirements:
   run:
     - python >=${{ python_min }}
     - numpy
-    - onnx
-    - skl2onnx
+    - onnx >=1.14.1
+    - packaging
+    - protobuf
+    - skl2onnx >=1.21.0
 
 tests:
   - python:
       imports:
         - onnxmltools
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
   - requirements:
       run:
         - pip
@@ -50,6 +54,7 @@ about:
   homepage: https://github.com/onnx/onnxmltools
 
 extra:
+  feedstock-name: onnxmltools
   recipe-maintainers:
     - xhochy
     - janjagusch
